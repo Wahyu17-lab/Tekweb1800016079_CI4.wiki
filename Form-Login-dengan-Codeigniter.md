@@ -8,7 +8,13 @@ Adapun langkah langkah dalam pembuatan form dengan framework  CI antara lain seb
 2.	Kemudian Ekstrak file yang sudah di download dalam folder xampp dan masukan ke dalam htdocs dan ubah nama nya kali ini saya namai dengan CI4.
 
 ![1  extract ci](https://user-images.githubusercontent.com/62318181/87051844-4f1df600-c22a-11ea-9e98-fcb931970285.JPG)
+
 3.	Untuk melihat apakah sudah terinstal atau belum menggunakan cmd dengan perintah seperti berikut :
         
 ![2 Capture](https://user-images.githubusercontent.com/62318181/87052320-d9fef080-c22a-11ea-9b88-9d991b6554d7.JPG)
+
 4.	Kemudian membuat database yang akan digunakan pada pembuatan form, caranya dengan menghidupkan xampp lalu akse https://localhost/phpmyadmin, lalu buat database seperti kebutuhan form,  seperti gambar di bawah ini :
+
+![5  dattabase](https://user-images.githubusercontent.com/62318181/87052624-2c401180-c22b-11ea-87dc-39f7a8c7f1f6.JPG)
+
+5.	Setelah selesai membuat database , kita masuk kedalam folder yang kita ekstrak tadi, pada kali ini folder saya , saya beri nama CI4. Kemudian kita buka folder tersebut pada teks/kode  editor. Pada kali ini folder yang kita gunakan adalah app. Sebelum lanjut lebih dalam pada pembuatan  form  kita hubungkan dulu antara database dengan projek form kita dengan cara masuk pada folder app/config/database.php. sesuaikan database dg nama database yang kita buat , pada username diisi dengan root. 
