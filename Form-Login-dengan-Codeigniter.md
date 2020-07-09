@@ -21,4 +21,21 @@ Adapun langkah langkah dalam pembuatan form dengan framework  CI antara lain seb
 
 ![6  setdbphp](https://user-images.githubusercontent.com/62318181/87052853-7a551500-c22b-11ea-9792-3f01cec97a15.JPG)
 
-6.	Kemudian kita buat models, dengan cara klik  kanan pada folder model lalu new file , pada kali ini saya menamai nya M_user.php,, kita buat code seperti gambar dibawah ini :
+6.	Kemudian kita buat models, dengan cara klik  kanan pada folder model lalu new file , pada kali ini saya menamai nya M_user.php, kita buat code seperti gambar dibawah ini :
+
+![7  setting m_user](https://user-images.githubusercontent.com/62318181/87053101-c1dba100-c22b-11ea-9b5d-2c4420c4c4c3.JPG)
+
+Dan pada function ini kita gunakan parameter email, password karna padaa model ini kita menggunakan email password untuk di cek atau login.
+7.	Lalu kita buat controller untuk login dengan cara klik kanan pada folder controller lalu new file , kali ini file saya beri nama login.php kemudian masukkan kode seperti dibawah ini :
+
+![8  set loginphp](https://user-images.githubusercontent.com/62318181/87053537-43333380-c22c-11ea-9496-e2a827c09e57.JPG)
+
+8.	Lalu kita buat user form nya pada folder view , user form adalah tampilan form yang akan ditampilkam , buat kode seperti dibawah ini:
+
+![9  set user_form](https://user-images.githubusercontent.com/62318181/87053929-b76dd700-c22c-11ea-904b-f73e38adbc36.JPG)
+
+9.	Setelah itu untuk user form , kita buat method , yaitu dengan memasukkan kode seperti yang saya tandai  dibawah ini 
+
+![10  a](https://user-images.githubusercontent.com/62318181/87054302-277c5d00-c22d-11ea-97c9-e1710179fa12.JPG)
+
+Dimana method = “ post “ untuk mengirimkan data lalu untuk action =”<?= base_url(login/login_action); ?> action sendiri berfungsi untuk mengarahkan kemana form akan dituju.
