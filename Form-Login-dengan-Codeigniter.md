@@ -26,6 +26,7 @@ Adapun langkah langkah dalam pembuatan form dengan framework  CI antara lain seb
 ![7  setting m_user](https://user-images.githubusercontent.com/62318181/87053101-c1dba100-c22b-11ea-9b5d-2c4420c4c4c3.JPG)
 
 Dan pada function ini kita gunakan parameter email, password karna padaa model ini kita menggunakan email password untuk di cek atau login.
+
 7.	Lalu kita buat controller untuk login dengan cara klik kanan pada folder controller lalu new file , kali ini file saya beri nama login.php kemudian masukkan kode seperti dibawah ini :
 
 ![8  set loginphp](https://user-images.githubusercontent.com/62318181/87053537-43333380-c22c-11ea-9496-e2a827c09e57.JPG)
@@ -39,3 +40,23 @@ Dan pada function ini kita gunakan parameter email, password karna padaa model i
 ![10  a](https://user-images.githubusercontent.com/62318181/87054302-277c5d00-c22d-11ea-97c9-e1710179fa12.JPG)
 
 Dimana method = “ post “ untuk mengirimkan data lalu untuk action =”<?= base_url(login/login_action); ?> action sendiri berfungsi untuk mengarahkan kemana form akan dituju.
+
+10.	Lalu buat function login_action pada controller login , seperti dibawah ini :
+
+![10  b](https://user-images.githubusercontent.com/62318181/87054610-8510a980-c22d-11ea-9a9e-633705a27ca7.JPG)
+
+11.	Lalu buat user_view pada folder views , user_view berisi halaman yang dituju setelah berhasil login, lalu masukkan kode seperti dibawah ini :
+
+![10  c](https://user-images.githubusercontent.com/62318181/87054813-c5702780-c22d-11ea-8638-a07ddb9add2d.JPG)
+
+12.	Lalu kita buat controller untuk tampilan user_view pada folder controller , kali ini saya namai dengan nama user.php lalu masukkan kode seperti di bawah ini :
+
+![10  d](https://user-images.githubusercontent.com/62318181/87055036-0405e200-c22e-11ea-92f3-e9adf3fafe02.JPG)
+
+13.	Lalu kita buat fungsi logout dengan mengupdate beberapa code di user_view.php seperti dibawah ini :
+
+![10  e](https://user-images.githubusercontent.com/62318181/87055431-85f60b00-c22e-11ea-955c-845d36dae5d9.JPG)
+
+14.	Lalu masuk ke file login.php pada folder controller , kita buat function untuk logout seperti gambar dibawah ini 
+
+![10  f](https://user-images.githubusercontent.com/62318181/87055575-bb025d80-c22e-11ea-90b0-730cf4bff880.JPG)
