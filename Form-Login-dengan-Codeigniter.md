@@ -18,3 +18,7 @@ Adapun langkah langkah dalam pembuatan form dengan framework  CI antara lain seb
 ![5  dattabase](https://user-images.githubusercontent.com/62318181/87052624-2c401180-c22b-11ea-87dc-39f7a8c7f1f6.JPG)
 
 5.	Setelah selesai membuat database , kita masuk kedalam folder yang kita ekstrak tadi, pada kali ini folder saya , saya beri nama CI4. Kemudian kita buka folder tersebut pada teks/kode  editor. Pada kali ini folder yang kita gunakan adalah app. Sebelum lanjut lebih dalam pada pembuatan  form  kita hubungkan dulu antara database dengan projek form kita dengan cara masuk pada folder app/config/database.php. sesuaikan database dg nama database yang kita buat , pada username diisi dengan root. 
+
+![6  setdbphp](https://user-images.githubusercontent.com/62318181/87052853-7a551500-c22b-11ea-9792-3f01cec97a15.JPG)
+
+6.	Kemudian kita buat models, dengan cara klik  kanan pada folder model lalu new file , pada kali ini saya menamai nya M_user.php,, kita buat code seperti gambar dibawah ini :
