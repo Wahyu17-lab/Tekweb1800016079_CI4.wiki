@@ -60,3 +60,17 @@ Dimana method = “ post “ untuk mengirimkan data lalu untuk action =”<?= ba
 14.	Lalu masuk ke file login.php pada folder controller , kita buat function untuk logout seperti gambar dibawah ini 
 
 ![10  f](https://user-images.githubusercontent.com/62318181/87055575-bb025d80-c22e-11ea-90b0-730cf4bff880.JPG)
+
+15.     Lalu setelah semua selesai kita jalankan dengan perintah php spark serve melalui cmd
+
+Tampilan Login form
+
+![10  g](https://user-images.githubusercontent.com/62318181/87056220-8511a900-c22f-11ea-93e9-e25f3b5d5564.JPG)
+
+Tampilan Ketika ketika gagal Login karena username atau paswword salah.
+
+![10  h](https://user-images.githubusercontent.com/62318181/87056451-dcb01480-c22f-11ea-918f-8b2b6aacf1d7.JPG)
+
+Tampilan Berhasil Login
+
+![10   j](https://user-images.githubusercontent.com/62318181/87056740-43353280-c230-11ea-8d3c-db4f262b7cd0.JPG)
